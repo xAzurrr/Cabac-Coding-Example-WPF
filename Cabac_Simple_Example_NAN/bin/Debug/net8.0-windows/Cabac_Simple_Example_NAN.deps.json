@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Cabac_Simple_Example_NAN/1.0.0": {
+        "runtime": {
+          "Cabac_Simple_Example_NAN.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cabac_Simple_Example_NAN/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
